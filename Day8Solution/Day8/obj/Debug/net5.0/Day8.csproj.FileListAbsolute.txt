@@ -1,0 +1,15 @@
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.exe
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.deps.json
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.runtimeconfig.json
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.runtimeconfig.dev.json
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.dll
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\bin\Debug\net5.0\Day8.pdb
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.GeneratedMSBuildEditorConfig.editorconfig
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.AssemblyInfoInputs.cache
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.AssemblyInfo.cs
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.csproj.CoreCompileInputs.cache
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.dll
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\refint\Day8.dll
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.pdb
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\Day8.genruntimeconfig.cache
+D:\MohamedEmadMohamedC08\Day8Solution\Day8\obj\Debug\net5.0\ref\Day8.dll

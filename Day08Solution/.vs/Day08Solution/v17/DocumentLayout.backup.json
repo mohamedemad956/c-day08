@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\MohamedEmadMohamedC08\\Day08Solution\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\ireadable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\ireadable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\iwritable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\iwritable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\imovable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\imovable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|d:\\mohamedemadmohamedc08\\day08solution\\day08\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F1B9868A-FECC-4417-BD61-6A6F562C8BB7}|Day08\\Day08.csproj|solutionrelative:day08\\ishape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Shape.cs",
+              "RelativeDocumentMoniker": "Day08\\Shape.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Shape.cs",
+              "RelativeToolTip": "Day08\\Shape.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAAAB8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T17:05:05.306Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "File.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\File.cs",
+              "RelativeDocumentMoniker": "Day08\\File.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\File.cs",
+              "RelativeToolTip": "Day08\\File.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:10:14.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IWritable.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IWritable.cs",
+              "RelativeDocumentMoniker": "Day08\\IWritable.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IWritable.cs",
+              "RelativeToolTip": "Day08\\IWritable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:08:02.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IReadable.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IReadable.cs",
+              "RelativeDocumentMoniker": "Day08\\IReadable.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IReadable.cs",
+              "RelativeToolTip": "Day08\\IReadable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:09:27.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Car.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Car.cs",
+              "RelativeDocumentMoniker": "Day08\\Car.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Car.cs",
+              "RelativeToolTip": "Day08\\Car.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:03:26.683Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Program.cs",
+              "RelativeDocumentMoniker": "Day08\\Program.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\Program.cs*",
+              "RelativeToolTip": "Day08\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:41:27.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMovable.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IMovable.cs",
+              "RelativeDocumentMoniker": "Day08\\IMovable.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IMovable.cs",
+              "RelativeToolTip": "Day08\\IMovable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T16:02:17.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IShape.cs",
+              "DocumentMoniker": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IShape.cs",
+              "RelativeDocumentMoniker": "Day08\\IShape.cs",
+              "ToolTip": "D:\\MohamedEmadMohamedC08\\Day08Solution\\Day08\\IShape.cs",
+              "RelativeToolTip": "Day08\\IShape.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-25T14:44:42.664Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
